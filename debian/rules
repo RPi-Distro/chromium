@@ -309,6 +309,9 @@ override_dh_shlibdeps:
 	dh_shlibdeps -- -l$(CURDIR)/$(component_libdir)
 endif
 
+override_dh_install:
+	dh_install -X.so.TOC
+
 override_dh_makeshlibs:
 	# /usr/lib/chromium is private to this source
 	dh_makeshlibs -Xusr/lib/chromium

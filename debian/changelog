@@ -5,6 +5,9 @@ chromium (156.0.8078.114-2) UNRELEASED; urgency=high
     Scrambling is used during pre-gen, but component builds turn off
     is_official_build which implicitly turns off message id scrambling and
     breaks stuff (Closes: #1155715).
+  * d/rules: do not ship the .so.TOC files. They are ninja relink stamps, and
+    the libvulkan* and libVk* globs in d/chromium-common.install matched them
+    along with the libraries.
 
  -- Andres Salomon <dilinger@debian.org>  Thu, 26 Nov 2026 03:25:22 -0500
 

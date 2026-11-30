@@ -186,6 +186,7 @@ defines+=use_gio=true \
 
 ifeq ($(component_build),yes)
 defines+=is_component_build=true
+defines+=enable_mojom_message_id_scrambling=true
 component_libdir = debian/chromium-common/usr/lib/chromium
 else
 defines+=is_official_build=true

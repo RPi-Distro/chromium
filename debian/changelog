@@ -1,4 +1,7 @@
-chromium (156.0.8078.114-2) UNRELEASED; urgency=high
+chromium (156.0.8078.129-1) UNRELEASED; urgency=high
+
+  [ Andres Salomon ]
+  * New upstream security release.
 
   [ Juan Manuel Méndez Rey ]
   * d/rules: turn on mojom_message_id_scrambling in component builds.

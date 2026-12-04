@@ -204,6 +204,7 @@ defines+=enable_validating_command_decoder=true
 
 ifeq ($(component_build),yes)
 defines+=is_component_build=true
+defines+=enable_mojom_message_id_scrambling=true
 component_libdir = debian/chromium-common/usr/lib/chromium
 else
 defines+=is_official_build=true
@@ -333,6 +334,9 @@ override_dh_shlibdeps:
 	# the private libraries are on no linker search path
 	dh_shlibdeps -- -l$(CURDIR)/$(component_libdir)
 endif
+
+override_dh_install:
+	dh_install -X.so.TOC
 
 override_dh_makeshlibs:
 	# /usr/lib/chromium is private to this source

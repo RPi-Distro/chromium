@@ -1,3 +1,36 @@
+chromium (156.0.8078.159-1~deb13u1) trixie-security; urgency=high
+
+  [ Andres Salomon ]
+  * New upstream security release.
+    - CVE-2026-121035
+    - CVE-2026-121052
+    - CVE-2026-121083
+    - CVE-2026-121118
+    - CVE-2026-147884
+    - CVE-2026-147895
+    - CVE-2026-148009
+    - CVE-2026-148081
+    - CVE-2026-147986
+    - CVE-2026-155242
+    - CVE-2026-121185
+    - CVE-2026-130982
+    - CVE-2026-153128
+    - CVE-2026-153232
+    - CVE-2026-153233
+    - CVE-2026-153311
+    - CVE-2026-155244
+    - CVE-2026-155247
+    - CVE-2026-155248
+    - CVE-2026-155250
+    - CVE-2026-155251
+    - CVE-2026-155252
+    - CVE-2026-155255
+    - CVE-2026-155256
+    - CVE-2026-121189
+    - CVE-2026-155257
+
+ -- Andres Salomon <dilinger@debian.org>  Fri, 18 Dec 2026 02:20:37 -0500
+
 chromium (156.0.8078.149-1~deb13u1) trixie-security; urgency=high
 
   [ Andres Salomon ]

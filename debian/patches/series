@@ -275,3 +275,4 @@ rpi/0019-gl-Disable-FallbackToSWIfGLES3NotSupported.patch
 rpi/v4l2-stateful-limit-instances.patch
 rpi/v4l2-do-not-advertise-stateless-codecs.patch
 rpi/v4l2-stateful-fix-instance-counting.patch
+rpi/v4l2-stateful-rearm-poll-after-pollerr.patch

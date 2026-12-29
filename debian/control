@@ -117,6 +117,7 @@ Depends:
 Recommends:
  chromium-l10n,
  rpi-chromium-mods,
+ ${widevine:Recommends}
 Suggests:
  chromium-shell,
  chromium-driver,

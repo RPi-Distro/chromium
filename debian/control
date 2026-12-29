@@ -116,6 +116,7 @@ Depends:
  chromium-common (= ${binary:Version}),
 Recommends:
  chromium-l10n,
+ rpi-chromium-mods,
 Suggests:
  chromium-shell,
  chromium-driver,

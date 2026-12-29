@@ -1,6 +1,6 @@
 debianization/manpage.patch
 debianization/sandbox.patch
-debianization/master-preferences.patch
+#debianization/master-preferences.patch
 debianization/clang-version.patch
 debianization/swiftshader-use-llvm-16.patch
 debianization/cross-build.patch
@@ -11,7 +11,7 @@ debianization/rust-disable-debugsym.patch
 debianization/search-engines.patch
 
 fixes/ps-print.patch
-fixes/widevine-locations.patch
+#fixes/widevine-locations.patch
 fixes/rust-clanglib.patch
 fixes/material-utils.patch
 fixes/gentoo-stylesheet.patch
@@ -42,13 +42,13 @@ fixes/verification-tokens.patch
 
 disable/tests.patch
 disable/tests-swiftshader.patch
-disable/signin.patch
+#disable/signin.patch
 disable/catapult.patch
 disable/font-tests.patch
 disable/google-api-warning.patch
 disable/third-party-cookies.patch
 disable/driver-chrome-path.patch
-disable/widevine-cdm-cu.patch
+#disable/widevine-cdm-cu.patch
 disable/clang-version-check.patch
 disable/screen-ai-blob.patch
 disable/node-version-ck.patch

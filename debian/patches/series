@@ -270,3 +270,4 @@ rpi/0017-disable-browser-sign-in-feature-by-default.patch
 rpi/enable-pipewire-camera.patch
 rpi/enable-AcceleratedVideoDecodeLinux.patch
 rpi/background-mode.patch
+rpi/0018-base-Use-udf-for-ImmediateCrash-on-ARMv7.patch

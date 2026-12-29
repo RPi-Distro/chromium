@@ -277,3 +277,4 @@ rpi/v4l2-do-not-advertise-stateless-codecs.patch
 rpi/v4l2-sandbox-allow-decoder-devices.patch
 rpi/v4l2-stateful-fix-instance-counting.patch
 rpi/v4l2-stateful-rearm-poll-after-pollerr.patch
+rpi/x11-add-bgrx-native-pixmap-binding.patch

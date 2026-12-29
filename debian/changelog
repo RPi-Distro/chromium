@@ -1,3 +1,49 @@
+chromium (1:156.0.8078.159-1+rpt1) forky; urgency=medium
+
+  * Import PiOS patches from Bookworm
+  * Remove debian patches duplicated by PiOS
+  * Remove debian's master_preferences file. Thanks to David Turner
+  * d/c: Remove system-config-printer from recommends
+  * Launcher: Add a low memory check and switch to zenoty for dialogs
+  * Launcher: extend NEON check to armv6l platforms
+  * Add --use-angle=gles unless --no-gl-override is specified
+  * Bump alternatives priority to 90
+  * d/r: Use DEB_VERSION_UPSTREAM from pkg-info.mk to determine upstream
+    version
+  * Move chromium-l10n to recommends
+  * rpi build customisations. Thanks to David Turner
+  * d/c: Add rpi-chromium-mods to chromium Recommends
+  * Add package recommend for libwidevinecdm0 on armhf. Thanks to David
+    Turner
+  * Limit gn threads to 5 on armhf to avoid allocation errors
+  * Disable background mode by default
+  * Disable loongarch statx patch
+  * base: Use udf instead of bkpt for ImmediateCrash() on ARMv7
+  * gl: Keep the GLES2 fallback on Linux
+  * Cap concurrent V4L2 decoders on bcm2835-codec
+  * Do not advertise codecs from V4L2 devices no decoder can drive
+  * Count V4L2 stateful decoder instances exactly once
+  * Keep polling the V4L2 stateful decoder after POLLERR
+  * Let the sandboxed GPU process use the V4L2 decoder and GBM backends.
+    Thanks to Tian Zheng
+  * Import RPi BGRX video frames as opaque X11 pixmaps. Thanks to Tian
+    Zheng
+  * Support cross-building armhf
+  * Allow fcntl(F_DUPFD_QUERY) in the seccomp sandbox
+  * Disable debian's patch that strips rust debug symbols
+  * Split the protoc plugin path fix out of Debian's cross-build patch
+  * Keep VA-API disabled on arm64
+  * Fix bootstrapping the bundled gn with our linker flags and when cross-
+    building
+  * Disable debian's search-engines patch
+  * Drop debian's NEWS entry about the search-engines patch
+  * Link arm64 with the Cortex-A53 erratum 843419 workaround
+  * Keep the monolithic armhf cross build instead of Debian's armhf
+    component build
+  * Launcher: raise the child IPC connection timeout on ≤512 MB boards
+
+ -- Serge Schneider <serge@raspberrypi.com>  Tue, 29 Dec 2026 22:43:06 +0000
+
 chromium (156.0.8078.159-1) unstable; urgency=high
 
   [ Andres Salomon ]

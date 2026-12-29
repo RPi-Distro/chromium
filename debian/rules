@@ -128,6 +128,9 @@ ifdef cross_pkg_config
 defines+=pkg_config=\"$(cross_pkg_config)\"
 endif
 
+# Raspberry Pi OS cross-builds armhf on an arm64 builder as one monolithic
+# official build, so Debian's armhf component build is not needed.
+COMPONENT_BUILD_ARCHS :=
 # A component build links the code into several hundred shared libraries
 # instead of one chrome binary. Name an architecture here to enable it.
 COMPONENT_BUILD_ARCHS ?= armhf

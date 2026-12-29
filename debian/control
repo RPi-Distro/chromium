@@ -206,7 +206,6 @@ Recommends:
  libgl1-mesa-dri,
  fonts-liberation,
  notification-daemon,
- system-config-printer,
 Breaks:
  chromium (<< ${binary:Version}),
 Replaces:

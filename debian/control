@@ -114,8 +114,9 @@ Depends:
  ${shlibs:Depends},
  libgtk-3-0t64 | xdg-desktop-portal-backend,
  chromium-common (= ${binary:Version}),
-Suggests:
+Recommends:
  chromium-l10n,
+Suggests:
  chromium-shell,
  chromium-driver,
 Provides:

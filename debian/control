@@ -33,7 +33,7 @@ Build-Depends:
  flex,
  xvfb,
  wdiff,
- golang,
+ golang:native,
  gperf,
  bison,
  nodejs:any,

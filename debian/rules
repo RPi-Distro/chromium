@@ -216,6 +216,13 @@ ifneq (,$(filter parallel=%,$(DEB_BUILD_OPTIONS)))
 njobs=$(patsubst parallel=%,%,$(filter parallel=%,$(DEB_BUILD_OPTIONS)))
 endif
 
+# Limit gn threads to 5 on armhf to avoid allocation errors
+ifeq (armhf,$(DEB_HOST_ARCH))
+threads=$(intcmp $(njobs),5,$(njobs),5)
+else
+threads=$(njobs)
+endif
+
 # whether to use ninja -v or not
 CR_VERBOSE=-v
 ifneq (,$(filter terse,$(DEB_BUILD_OPTIONS)))
@@ -296,7 +303,7 @@ override_dh_auto_configure: test_armhf_neon
 	test ! -d pre-gen || ln -sf $(DEB_HOST_ARCH) pre-gen/arch
 
 override_dh_auto_build-arch: out/Release/gn
-	./out/Release/gn gen out/Release --args="$(defines)"
+	./out/Release/gn gen out/Release --args="$(defines)" --threads="$(threads)"
 	test ! -d pre-gen || python3 debian/deb_pre_gen.py -C out/Release add-ninja-hooks
 	ninja $(CR_VERBOSE) -j$(njobs) -C out/Release chrome chrome_sandbox content_shell chromedriver headless_shell
 	cp out/Release/chrome out/Release/chromium
@@ -309,7 +316,7 @@ override_dh_auto_build-arch: out/Release/gn
 	    < chrome/app/resources/manpage.1.in > out/Release/chromium.1
 
 override_dh_auto_build-indep: out/Release/gn
-	./out/Release/gn gen out/Release --args="$(defines)"
+	./out/Release/gn gen out/Release --args="$(defines)" --threads="$(threads)"
 	test ! -d pre-gen || python3 debian/deb_pre_gen.py -C out/Release add-ninja-hooks
 	ninja $(CR_VERBOSE) -j$(njobs) -C out/Release packed_resources
 	rm -f out/Release/locales/en-US.pak

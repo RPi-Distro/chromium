@@ -98,7 +98,9 @@ ifeq (amd64,$(DEB_HOST_ARCH))
 defines+=host_cpu=\"x64\" use_vaapi=true
 endif
 ifeq (arm64,$(DEB_HOST_ARCH))
-defines+=host_cpu=\"arm64\" use_v4l2_codec=true use_vaapi=true
+# Debian enabled VA-API for arm64; the Pi has no VA-API driver and decodes
+# via V4L2, so keep it off to avoid perturbing decoder selection.
+defines+=host_cpu=\"arm64\" use_v4l2_codec=true use_vaapi=false
 # use_av1_hw_decoder is enabled by default for vaapi, but disabled for
 # v4l2, we can remove it when chromium enables it for v4l2 by default
 defines+=use_av1_hw_decoder=true
